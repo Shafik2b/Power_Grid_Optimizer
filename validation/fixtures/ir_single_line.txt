@@ -1,0 +1,7 @@
+# synthetic=true
+# DATA_KIND: IR_DROP_GRID_SYNTHETIC
+# SEED: 999
+# UNITS: Voltages in V; IR drop and margin in mV.
+# NOTE: Single-line fixture for parse validation.
+tile_id,cell_id,x,y,layer,v_nom_v,ir_drop_mv,v_actual_v,vmin_spec_v,margin_mv,status
+TILE_X3_Y2_LM1,CELL_M1_X3_Y2,3,2,M1,1.000000,50.000,0.950000,0.900000,50.000,PASS

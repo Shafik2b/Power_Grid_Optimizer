@@ -1,0 +1,7 @@
+# synthetic=true
+# DATA_KIND: EM_GRID_SYNTHETIC
+# SEED: 999
+# UNITS: Current density in A/cm^2; current in mA; geometry in um; margin_pct positive means safe.
+# NOTE: Single-line fixture for parse validation.
+tile_id,wire_id,x,y,layer,current_ma,width_um,thickness_um,j_a_per_cm2,j_limit_a_per_cm2,margin_pct,status
+TILE_X4_Y3_LM1,WIRE_M1_X4_Y3,4,3,M1,1.200,0.800000,0.080000,1875000.000,2500000.000,25.000,PASS
